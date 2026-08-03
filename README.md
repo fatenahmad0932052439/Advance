@@ -1,77 +1,132 @@
-# Getting Started with Create React App
+# 📋 Advance Form
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A multi-field React registration form that demonstrates handling different input types, state management with Context API, client-side persistence using cookies, and live preview navigation.
 
-## Available Scripts
+## ✨ Features
 
-In the project directory, you can run:
+- Personal information form
+- Name and bio fields
+- Gender selection
+- Multiple skills selection
+- Country selection
+- Date of birth picker
+- Image upload
+- Video upload
+- Global state management using React Context API
+- Automatically restores saved form data from cookies
+- Live preview page
+- React Router navigation
 
-### `npm start`
+---
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## 🛠️ Built With
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+- React
+- React Context API
+- React Router DOM
+- js-cookie
+- Create React App
+- CSS
 
-### `npm test`
+---
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## 📦 Installation
 
-### `npm run build`
+Clone the repository:
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+```bash
+git clone https://github.com/your-username/Advance-form.git
+```
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+Navigate to the project folder:
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+```bash
+cd Advance-form
+```
 
-### `npm run eject`
+Install dependencies:
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+```bash
+npm install
+```
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+---
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+## 🚀 Running the Project
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+Start the development server:
 
-## Learn More
+```bash
+npm start
+```
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+Open your browser:
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+```
+http://localhost:3000
+```
 
-### Code Splitting
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+## 📂 Form Fields
 
-### Analyzing the Bundle Size
+The application collects the following information:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+- Name
+- About Me
+- Gender
+- Skills
+- Country
+- Date of Birth
+- Profile Image
+- Video Upload
 
-### Making a Progressive Web App
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+## 💾 Data Persistence
 
-### Advanced Configuration
+The application stores form data using **Cookies**.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+When the page is refreshed:
 
-### Deployment
+- Previously entered information is automatically restored.
+- Users can continue editing without losing their progress.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+---
 
-### `npm run build` fails to minify
+## 🧭 Navigation
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
-"# Advanced-form" 
-"# Advanced-form" 
-"# Advance-form" 
-"# Advance" 
-"# Advance" 
-"# Advance" 
-"# Advance" 
+The application uses **React Router** to navigate between pages.
+
+Users can review their submitted information by clicking:
+
+**Check your information**
+
+---
+
+## 📷 Preview
+
+The application allows users to:
+
+- Fill out a complete registration form.
+- Select multiple skills.
+- Upload image and video files.
+- Persist data using cookies.
+- Navigate to a live preview page to review entered information.
+
+---
+
+## 🚀 Future Improvements
+
+- Add form validation.
+- Display image and video previews.
+- Store data in Local Storage or a backend database.
+- Replace cookies with a more scalable persistence solution.
+- Improve responsive design.
+- Add unit and integration tests using React Testing Library.
+
+---
+
+## 📄 License
+
+This project was created for learning and practice purposes.
